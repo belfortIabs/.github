@@ -1,12 +1,20 @@
-## Hi there 👋
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/a81f0598-59b1-4160-95d3-661cab99f6a8">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/a6abe4d5-e849-435c-8319-70029f08d201">
+  <img width=600 alt="Belfort">
+</picture>
+</p>
+<br/>
 
-<!--
+## In an AI-First World, Trust Is All You Need
 
-**Here are some ideas to get you started:**
+We combine breakthroughs in hardware and algorithms to build the next paradigm of encrypted computing.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Our mission is to make encrypted compute, the ability to process data without ever decrypting it, a practical reality.
+
+___
+
+[Belfortlabs.com](https://belfortlabs.com)
+
+[LinkedIn](https://www.linkedin.com/company/belfortlabs) | [X](https://x.com/belfortlabs)
